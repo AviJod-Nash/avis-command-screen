@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "avis-command-screen",
+  "version": "${version}",
+  "name": "Avi's Command Screen",
+  "description": "Command editor with a small language (ACS) for command blocks.",
+  "authors": [
+    "Avi_jod"
+  ],
+  "license": "MIT",
+  "icon": "assets/avis-command-screen/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.avi.client.AviSCommandScreenClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "avis-command-screen.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": [
+      "26.4",
+      "26.4.1"
+    ],
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
